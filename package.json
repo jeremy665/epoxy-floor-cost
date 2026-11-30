@@ -1,0 +1,45 @@
+{
+  "name": "epoxy-floor-cost",
+  "version": "1.0.0",
+  "description": "Zero-dependency epoxy garage floor cost, coverage, and material estimator (DIY kits vs 100%-solids professional metallic/flake installs).",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "epoxy",
+    "garage-floor",
+    "cost-calculator",
+    "construction",
+    "flooring",
+    "estimator",
+    "home-improvement"
+  ],
+  "author": "Jeremy Adams <jeremy@theseoagent.ai>",
+  "license": "MIT",
+  "homepage": "https://epoxygaragefloorcost.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremy665/epoxy-floor-cost.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/epoxy-floor-cost/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
